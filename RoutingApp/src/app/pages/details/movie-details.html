@@ -1,0 +1,19 @@
+<div class="container" *ngIf="movie; else notFound">
+  <div class="movie-card">
+    <img [src]="movie.image" alt="{{ movie.title }}">
+    <div>
+  <h2>{{ movie.title }}</h2>
+  <p>ID: {{ movie.id }}</p>
+  <p>Year: {{ movie.year }}</p>
+      <p class="center"><a [routerLink]="['/']">← Back to list</a></p>
+    </div>
+  </div>
+</div>
+
+<ng-template #notFound>
+  <div class="container center">
+    <h2>Movie not found</h2>
+    <p>We couldn't find a movie with ID <strong>{{ movieId }}</strong>.</p>
+    <p><a [routerLink]="['/']">Back to Home</a></p>
+  </div>
+</ng-template>

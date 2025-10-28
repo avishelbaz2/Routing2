@@ -1,0 +1,51 @@
+/* Movie grid styles */
+.container {
+	padding: 1rem;
+	max-width: 1000px;
+	margin: 0 auto;
+}
+
+.movies-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+	gap: 1rem;
+	margin-top: 1rem;
+}
+
+.movie-card {
+	background: #1b1b1b;
+	border-radius: 8px;
+	overflow: hidden;
+	cursor: pointer;
+	display: flex;
+	gap: 0.5rem;
+	align-items: center;
+	padding: 0.5rem;
+	transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.movie-card:hover {
+	transform: translateY(-6px);
+	box-shadow: 0 6px 18px rgba(0,0,0,0.6);
+}
+
+.movie-card img {
+	width: 80px;
+	height: 120px;
+	object-fit: cover;
+	border-radius: 4px;
+}
+
+.movie-card h3 {
+	margin: 0 0 6px 0;
+	font-size: 1rem;
+}
+
+.movie-card p {
+	margin: 0;
+	color: #bbb;
+	font-size: 0.9rem;
+}
+
+/* helper */
+.center { text-align: center; }
